@@ -1,0 +1,5 @@
+{
+  "project":"screen_evidence", "cwd":".", "max_parallel":3,
+  "phases":[{"name":"classifieds","grid":{"task":[0,1,2,3,17,18,19,20],"rep":[1,2],"view":["text","image"]},
+  "template":{"id":"q${task}_r${rep}_${view}","cmd":"python browser.py q${task}_r${rep}_${view} start","expected_output":"episodes/q${task}_r${rep}_${view}/result.json"}}]
+}

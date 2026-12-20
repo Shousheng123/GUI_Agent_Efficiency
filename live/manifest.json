@@ -1,0 +1,188 @@
+{
+  "project": "screen_evidence",
+  "cwd": ".",
+  "conda": "base",
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "max_parallel": 3,
+  "oom_retry": {
+    "delay": 120,
+    "max_attempts": 3
+  },
+  "phases": [
+    {
+      "name": "classifieds",
+      "depends_on": [],
+      "jobs": [
+        {
+          "id": "q0_r1_text",
+          "cmd": "python browser.py q0_r1_text start",
+          "expected_output": "episodes/q0_r1_text/result.json"
+        },
+        {
+          "id": "q0_r1_image",
+          "cmd": "python browser.py q0_r1_image start",
+          "expected_output": "episodes/q0_r1_image/result.json"
+        },
+        {
+          "id": "q0_r2_text",
+          "cmd": "python browser.py q0_r2_text start",
+          "expected_output": "episodes/q0_r2_text/result.json"
+        },
+        {
+          "id": "q0_r2_image",
+          "cmd": "python browser.py q0_r2_image start",
+          "expected_output": "episodes/q0_r2_image/result.json"
+        },
+        {
+          "id": "q1_r1_text",
+          "cmd": "python browser.py q1_r1_text start",
+          "expected_output": "episodes/q1_r1_text/result.json"
+        },
+        {
+          "id": "q1_r1_image",
+          "cmd": "python browser.py q1_r1_image start",
+          "expected_output": "episodes/q1_r1_image/result.json"
+        },
+        {
+          "id": "q1_r2_text",
+          "cmd": "python browser.py q1_r2_text start",
+          "expected_output": "episodes/q1_r2_text/result.json"
+        },
+        {
+          "id": "q1_r2_image",
+          "cmd": "python browser.py q1_r2_image start",
+          "expected_output": "episodes/q1_r2_image/result.json"
+        },
+        {
+          "id": "q2_r1_text",
+          "cmd": "python browser.py q2_r1_text start",
+          "expected_output": "episodes/q2_r1_text/result.json"
+        },
+        {
+          "id": "q2_r1_image",
+          "cmd": "python browser.py q2_r1_image start",
+          "expected_output": "episodes/q2_r1_image/result.json"
+        },
+        {
+          "id": "q2_r2_text",
+          "cmd": "python browser.py q2_r2_text start",
+          "expected_output": "episodes/q2_r2_text/result.json"
+        },
+        {
+          "id": "q2_r2_image",
+          "cmd": "python browser.py q2_r2_image start",
+          "expected_output": "episodes/q2_r2_image/result.json"
+        },
+        {
+          "id": "q3_r1_text",
+          "cmd": "python browser.py q3_r1_text start",
+          "expected_output": "episodes/q3_r1_text/result.json"
+        },
+        {
+          "id": "q3_r1_image",
+          "cmd": "python browser.py q3_r1_image start",
+          "expected_output": "episodes/q3_r1_image/result.json"
+        },
+        {
+          "id": "q3_r2_text",
+          "cmd": "python browser.py q3_r2_text start",
+          "expected_output": "episodes/q3_r2_text/result.json"
+        },
+        {
+          "id": "q3_r2_image",
+          "cmd": "python browser.py q3_r2_image start",
+          "expected_output": "episodes/q3_r2_image/result.json"
+        },
+        {
+          "id": "q17_r1_text",
+          "cmd": "python browser.py q17_r1_text start",
+          "expected_output": "episodes/q17_r1_text/result.json"
+        },
+        {
+          "id": "q17_r1_image",
+          "cmd": "python browser.py q17_r1_image start",
+          "expected_output": "episodes/q17_r1_image/result.json"
+        },
+        {
+          "id": "q17_r2_text",
+          "cmd": "python browser.py q17_r2_text start",
+          "expected_output": "episodes/q17_r2_text/result.json"
+        },
+        {
+          "id": "q17_r2_image",
+          "cmd": "python browser.py q17_r2_image start",
+          "expected_output": "episodes/q17_r2_image/result.json"
+        },
+        {
+          "id": "q18_r1_text",
+          "cmd": "python browser.py q18_r1_text start",
+          "expected_output": "episodes/q18_r1_text/result.json"
+        },
+        {
+          "id": "q18_r1_image",
+          "cmd": "python browser.py q18_r1_image start",
+          "expected_output": "episodes/q18_r1_image/result.json"
+        },
+        {
+          "id": "q18_r2_text",
+          "cmd": "python browser.py q18_r2_text start",
+          "expected_output": "episodes/q18_r2_text/result.json"
+        },
+        {
+          "id": "q18_r2_image",
+          "cmd": "python browser.py q18_r2_image start",
+          "expected_output": "episodes/q18_r2_image/result.json"
+        },
+        {
+          "id": "q19_r1_text",
+          "cmd": "python browser.py q19_r1_text start",
+          "expected_output": "episodes/q19_r1_text/result.json"
+        },
+        {
+          "id": "q19_r1_image",
+          "cmd": "python browser.py q19_r1_image start",
+          "expected_output": "episodes/q19_r1_image/result.json"
+        },
+        {
+          "id": "q19_r2_text",
+          "cmd": "python browser.py q19_r2_text start",
+          "expected_output": "episodes/q19_r2_text/result.json"
+        },
+        {
+          "id": "q19_r2_image",
+          "cmd": "python browser.py q19_r2_image start",
+          "expected_output": "episodes/q19_r2_image/result.json"
+        },
+        {
+          "id": "q20_r1_text",
+          "cmd": "python browser.py q20_r1_text start",
+          "expected_output": "episodes/q20_r1_text/result.json"
+        },
+        {
+          "id": "q20_r1_image",
+          "cmd": "python browser.py q20_r1_image start",
+          "expected_output": "episodes/q20_r1_image/result.json"
+        },
+        {
+          "id": "q20_r2_text",
+          "cmd": "python browser.py q20_r2_text start",
+          "expected_output": "episodes/q20_r2_text/result.json"
+        },
+        {
+          "id": "q20_r2_image",
+          "cmd": "python browser.py q20_r2_image start",
+          "expected_output": "episodes/q20_r2_image/result.json"
+        }
+      ]
+    }
+  ]
+}
